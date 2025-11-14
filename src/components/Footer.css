@@ -1,0 +1,33 @@
+@import url('https://fonts.googleapis.com/css2?family=Silkscreen:wght@400;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Audiowide&display=swap');
+#footercontainer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    height: 300px;
+    font-family: "Silkscreen", sans-serif;
+    
+    
+}
+
+#footercontents{
+    display: flex;
+    gap: 10%;
+    flex-direction: row;
+    margin-top: 20%;
+    color: white;
+}
+#footerlogo{
+    color: white;
+    text-align: center;
+    background-color: rgb(243, 0, 122);
+    color: rgb(24, 3, 32);
+    border-radius: 20px;
+    font-family: "Audiowide", sans-serif;
+    font-size: 250px;
+}
+#footerlogodiv{
+    padding-top: 40px;
+    padding-bottom: 40px;
+}

@@ -1,0 +1,29 @@
+@import url('https://fonts.googleapis.com/css2?family=Audiowide&display=swap');
+#scrolltextcontainer{
+    display: flex;
+    overflow: hidden;
+    white-space: nowrap;
+    font-family: "Audiowide", sans-serif;
+    outline: 5px solid rgb(255, 239, 100)
+}
+
+#scrolltext{
+    border: 1px soild white;
+    font-size: 150px;
+    animation:scroll 2s linear infinite;
+}
+
+.fill{
+    color: rgb(255, 255, 255);
+}
+.blue{
+    color: yellow;
+}
+@keyframes  scroll{
+    0%{
+        transform: translateX(0);
+    }
+    100%{
+        transform: translateX(-100% );
+    }
+}

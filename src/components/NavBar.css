@@ -1,0 +1,34 @@
+@import url('https://fonts.googleapis.com/css2?family=Silkscreen:wght@400;700&display=swap');
+#navcontainer{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    margin-inline: auto;
+    margin-top: 30px;
+    justify-content: center;
+    border: 1px solid rgb(243, 0, 122);
+    gap: 20px;
+    border-radius: 10px;
+    padding: 0px;
+    font-family: "Silkscreen", sans-serif;
+    width: 700px;
+    height: 50px;
+}
+
+
+#btn{
+    color: white;
+    font-size: 20px;
+    padding-inline: 10px;
+}
+
+#btn:hover{
+    cursor: pointer;
+    color: rgb(243, 0, 122);
+}
+
+#logo{
+    cursor: pointer;
+    padding-inline: 10px;
+    width: 8%;
+}
