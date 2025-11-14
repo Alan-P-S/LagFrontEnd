@@ -8,6 +8,7 @@ import AboutUs from "./components/AboutUs";
 import GameDemo from "./components/GameDemo";
 import ScrollText from "./components/ScrollText";
 import Footer from "./components/Footer.JSX";
+import GamesPage from "./pages/GamesPage.jsx";
 function App() {
   const [count, setCount] = useState(0);
 
@@ -20,6 +21,7 @@ function App() {
         <GameDemo></GameDemo>
         <ScrollText name="GAM" highlight="ES"></ScrollText>
         <Footer></Footer> */}
+        <GamesPage></GamesPage>
       </div>
     </>
   );
